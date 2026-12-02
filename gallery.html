@@ -1,0 +1,358 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Stayora Hotel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <!-- Font Awesome 6 Icons CDN -->
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar">
+        <a class="navbar-brand fw-bold" href="index.html" alt="logo">
+            <img src="./images/stayora-logo.png" class="navbar-logo "  alt="Logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav navbar-text mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link home-btn" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="room.html">Rooms</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="experience.html">Experiences</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="testimonials.html">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+            <div class="booking-button">
+                <button type="button" class="xyz-btn">
+                    <a class="xyz-btn fw-bold" href="booking.html">Book Now</a>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="gallery-hero">
+    <div class="gallery-hero-overlay"></div>
+
+    <div class="container gallery-hero-content">
+        <span>EXPLORE THE BEAUTY OF STAYORA</span>
+        <h1>The Stayora <em>Collection</em></h1>
+        <p>
+            A visual journey through beautiful spaces,
+            thoughtful details and unforgettable experiences.
+        </p>
+        <a href="#stayora-gallery" class="gallery-explore-btn">
+            EXPLORE THE GALLERY <i class="fa-solid fa-down-long"></i>
+        </a>
+    </div>
+</section>
+
+<section class="stayora-gallery-section" id="stayora-gallery">
+    <div class="container">
+        <div class="gallery-heading text-center">
+            <span>THE BEAUTY IN EVERY DETAIL</span>
+            <h2>A World Worth <em>Exploring</em></h2>
+            <p>
+                From elegant spaces to memorable experiences,
+                discover Stayora through every frame.
+            </p>
+        </div>
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">All Moments</button>
+            <button class="filter-btn" data-filter="rooms">Rooms & Suites</button>
+            <button class="filter-btn" data-filter="dining">Dining</button>
+            <button class="filter-btn" data-filter="experiences">Experiences</button>
+            <button class="filter-btn" data-filter="interiors">Interiors</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+            <!-- 01 -->
+            <div class="gallery-item tall" data-category="rooms">
+                <img src="./images/delux-room.png" alt="Deluxe Room">
+                <div class="gallery-caption">
+                    <h4>The Art of Comfort</h4>
+                </div>
+            </div>
+
+            <!-- 02 -->
+            <div class="gallery-item wide" data-category="interiors">
+                <img src="./images/gallery-hero.jpg" alt="Hotel Lobby">
+                <div class="gallery-caption">
+                    <h4>Elegance in Every Corner</h4>
+                </div>
+            </div>
+
+            <!-- 03 -->
+            <div class="gallery-item" data-category="dining">
+                <img src="./images/fine-dining2.jpg" alt="Fine Dining">
+                <div class="gallery-caption">
+                    <h4>A Taste of Excellence</h4>
+                </div>
+            </div>
+
+            <!-- 04 -->
+            <div class="gallery-item" data-category="rooms">
+                <img src="./images/hotelroom3-cover.jpg" alt="Executive Suite">
+                <div class="gallery-caption">
+                    <h4>Refined Living</h4>
+                </div>
+            </div>
+
+            <!-- 05 -->
+            <div class="gallery-item tall" data-category="experiences">
+                <img src="./images/spa-wellness.jpg" alt="Spa Wellness">
+                <div class="gallery-caption">
+                    <h4>Moments of Serenity</h4>
+                </div>
+            </div>
+
+            <!-- 06 -->
+            <div class="gallery-item" data-category="interiors">
+                <img src="./images/hospitality.png" alt="Hotel Hospitality">
+                <div class="gallery-caption">
+                    <h4>Thoughtful Hospitality</h4>
+                </div>
+            </div>
+
+            <!-- 07 -->
+            <div class="gallery-item wide" data-category="rooms">
+                <img src="./images/room3.jpg" alt="Presidential Suite">
+                <div class="gallery-caption">
+                    <h4>Luxury Redefined</h4>
+                </div>
+            </div>
+
+            <!-- 08 -->
+            <div class="gallery-item" data-category="dining">
+                <img src="./images/fine-dining-hall.jpg" alt="Restaurant Interior">
+                <div class="gallery-caption">
+                    <h4>Dining in Style</h4>
+                </div>
+            </div>
+
+            <!-- 09 -->
+            <div class="gallery-item" data-category="experiences">
+                <img src="./images/private-celebration.png" alt="Private Celebrations">
+                <div class="gallery-caption">
+                    <h4>Celebrate Beautifully</h4>
+                </div>
+            </div>
+
+            <!-- 10 -->
+            <div class="gallery-item tall" data-category="interiors">
+                <img src="./images/gallery-corridor.png" alt="Hotel Corridor">
+                <div class="gallery-caption">
+                    <h4>Details That Delight</h4>
+                </div>
+            </div>
+
+            <!-- 11 -->
+            <div class="gallery-item" data-category="rooms">
+                <img src="./images/hotelroom5-cover.jpg" alt="Room Details">
+                <div class="gallery-caption">
+                    <h4>Comfort, Curated</h4>
+                </div>
+            </div>
+
+            <!-- 12 -->
+            <div class="gallery-item wide" data-category="dining">
+                <img src="./images/fine-dinning.png" alt="Dining Experience">
+                <div class="gallery-caption">
+                    <h4>Made for Memorable Meals</h4>
+                </div>
+            </div>
+
+            <!-- 13 -->
+            <div class="gallery-item" data-category="experiences">
+                <img src="./images/experience-8.jpg" alt="Poolside Escape">
+                <div class="gallery-caption">
+                    <h4>A Refreshing Escape</h4>
+                </div>
+            </div>
+
+            <!-- 14 -->
+            <div class="gallery-item" data-category="interiors">
+                <img src="./images/about-image.jpg" alt="Hotel Lounge">
+                <div class="gallery-caption">
+                    <h4>Spaces to Unwind</h4>
+                </div>
+            </div>
+
+            <!-- 15 -->
+            <div class="gallery-item tall" data-category="rooms">
+                <img src="./images/experience-6.jpg" alt="Room View">
+                <div class="gallery-caption">
+                    <h4>Wake Up to Beauty</h4>
+                </div>
+            </div>
+
+            <!-- 16 -->
+            <div class="gallery-item" data-category="dining">
+                <img src="./images/experience-5.jpg" alt="Breakfast">
+                <div class="gallery-caption">
+                    <h4>Beautiful Mornings</h4>
+                </div>
+            </div>
+
+            <!-- 17 -->
+            <div class="gallery-item wide" data-category="experiences">
+                <img src="./images/experience-9.jpg" alt="Hotel Evening">
+                <div class="gallery-caption">
+                    <h4>Evenings to Remember</h4>
+                </div>
+            </div>
+
+            <!-- 18 -->
+            <div class="gallery-item" data-category="interiors">
+                <img src="./images/about2-image.jpg" alt="Hotel Details">
+                <div class="gallery-caption">
+                    <h4>The Finest Details</h4>
+                </div>
+            </div>
+
+            <!-- 19 -->
+            <div class="gallery-item wide" data-category="experiences">
+                <img src="./images/experience-7.jpg" alt="The Grand Welcome">
+                <div class="gallery-caption">
+                    <h4>The Grand Welcome</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <!-- FOOTER SECTION -->
+<footer id="contact" class="footer-section">
+    <div class="footer-image">
+        <img src="./images/stayora-hotel.png" alt="Stayora Hotel luxury interior">
+    </div>
+    <div class="footer-overlay"></div>
+    <div class="container footer-detail">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6 footer-column">
+                <a class="footer-logo" href="index.html">
+                    <img src="./images/stayora-logo.png" alt="Stayora Hotel Logo">
+                </a>
+                <p class="logo-para">
+                    Experience timeless elegance, exceptional
+                    hospitality, and thoughtfully designed comfort.
+                    At Stayora Hotel, every stay becomes a beautiful
+                    memory.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="Whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6 col-6 footer-column">
+                <h4>Explore</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Stayora</a>
+                <a href="room.html">Rooms & Suites</a>
+                <a href="experience.html">Experiences</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6 footer-column">
+                <h4>Guest Services</h4>
+                <a href="booking.html">Book Your Stay</a>
+                <a href="room.html">Room Amenities</a>
+                <a href="experience.html">Dining & Wellness</a>
+                <a href="contact.html">Frequently Asked Questions</a>
+                <a href="contact.html">Find Our Location</a>
+            </div>
+            <div class="col-lg-3 col-md-6 footer-column">
+                <h4>Get In Touch</h4>
+                <div class="contact-item">
+                    <span class="footer-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </span>
+                    <p>
+                        Stayora Hotel<br>
+                        Your destination address<br>
+                        Lucknow, India
+                    </p>
+                </div>
+                <div class="contact-item">
+                    <span class="footer-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </span>
+                    <p>
+                        <a href="tel:+919786452301">
+                            +91 9786452301
+                        </a>
+                    </p>
+                </div>
+                <div class="contact-item">
+                    <span class="footer-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </span>
+                    <p>
+                        <a href="mailto:info@stayorahotel.com">
+                            info@stayorahotel.com
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="container footer-bottom">
+        <div class="copyright">
+            © 2026 <strong>Stayora Hotel</strong>.
+            All Rights Reserved.
+        </div>
+        <div class="footer-bottom-links">
+            <a href="#privacy">Privacy Policy</a>
+            <a href="#terms">Terms & Conditions</a>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+ <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+<!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,396 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Stayora Hotel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <!-- Font Awesome 6 Icons CDN -->
+    <link rel="stylesheet" href="booking.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar">
+        <a class="navbar-brand fw-bold" href="index.html" alt="logo">
+            <img src="./images/stayora-logo.png" class="navbar-logo "  alt="Logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav navbar-text mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link home-btn" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="room.html">Rooms</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="experience.html">Experiences</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="testimonials.html">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="gallery.html">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+            <div class="booking-button">
+                <button type="button" class="xyz-btn">
+                    <a class="xyz-btn fw-bold" href="booking.html">Book Now</a>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+<section class="stayora-booking-section" id="booking">
+    <div class="container">
+        <div class="booking-heading">
+            <span class="booking-subtitle">STAYORA HOTEL · RESERVATIONS</span>
+            <h1>Reserve Your Stay</h1>
+            <p>Tell us about your plans. We'll make your stay memorable.</p>
+            <div class="booking-heading-line"></div>
+        </div>
+        <div class="booking-layout">
+            <div class="booking-form-wrapper">
+                <form action="#" method="post">
+                    <div class="booking-form-group">
+                        <div class="booking-group-heading">
+                            <span class="booking-icon">
+                                <i class="fa-regular fa-calendar-days"></i>
+                            </span>
+                            <div>
+                                <h3>Stay Information</h3>
+                                <p>Choose your preferred dates and guests.</p>
+                            </div>
+                        </div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="checkin">Check-in Date <span>*</span></label>
+                                <input type="date" id="checkin" name="checkin" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="checkout">Check-out Date <span>*</span></label>
+                                <input type="date" id="checkout" name="checkout" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="adults">Adults <span>*</span></label>
+                                <select id="adults" name="adults" required>
+                                    <option value="">Select Adults</option>
+                                    <option>1 Adult</option>
+                                    <option selected>2 Adults</option>
+                                    <option>3 Adults</option>
+                                    <option>4 Adults</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="children">Children</label>
+                                <select id="children" name="children">
+                                    <option selected>0 Children</option>
+                                    <option>1 Child</option>
+                                    <option>2 Children</option>
+                                    <option>3 Children</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="room-count">Rooms <span>*</span></label>
+                                <select id="room-count" name="rooms" required>
+                                    <option value="">Select Rooms</option>
+                                    <option selected>1 Room</option>
+                                    <option>2 Rooms</option>
+                                    <option>3 Rooms</option>
+                                    <option>4 Rooms</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="booking-separator"></div>
+                    <div class="booking-form-group">
+                        <div class="booking-group-heading">
+                            <span class="booking-icon">
+                                <i class="fa-solid fa-bed"></i>
+                            </span>
+                            <div>
+                                <h3>Room Selection</h3>
+                                <p>Choose the room that matches your comfort.</p>
+                            </div>
+                        </div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="room-type">Room Category <span>*</span></label>
+                                <select id="room-type" name="room_type" required>
+                                    <option value="">Select Room</option>
+                                    <option>Deluxe Room</option>
+                                    <option>Executive Suite</option>
+                                    <option>Presidential Suite</option>
+                                    <option>No Preference</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="bed-type">Bed Preference</label>
+                                <select id="bed-type" name="bed_type">
+                                    <option value="">Select Preference</option>
+                                    <option>King Bed</option>
+                                    <option>Twin Beds</option>
+                                    <option>No Preference</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="booking-separator"></div>
+                    <div class="booking-form-group">
+                        <div class="booking-group-heading">
+                            <span class="booking-icon">
+                                <i class="fa-regular fa-user"></i>
+                            </span>
+                            <div>
+                                <h3>Guest Details</h3>
+                                <p>Please provide your contact information.</p>
+                            </div>
+                        </div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="first-name">First Name <span>*</span></label>
+                                <input type="text" id="first-name" name="first_name"
+                                    placeholder="Enter your first name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="last-name">Last Name <span>*</span></label>
+                                <input type="text" id="last-name" name="last_name"
+                                    placeholder="Enter your last name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="guest-email">Email Address <span>*</span></label>
+                                <input type="email" id="guest-email" name="email"
+                                    placeholder="yourname@example.com" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="guest-phone">Phone Number <span>*</span></label>
+                                <input type="tel" id="guest-phone" name="phone"
+                                    placeholder="+91 Enter phone number" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="guest-country">Country / Region</label>
+                                <select id="guest-country" name="country">
+                                    <option value="">Select Country</option>
+                                    <option selected>India</option>
+                                    <option>United States</option>
+                                    <option>United Kingdom</option>
+                                    <option>United Arab Emirates</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="occasion">Purpose of Visit</label>
+                                <select id="occasion" name="occasion">
+                                    <option value="">Select Purpose</option>
+                                    <option>Leisure & Vacation</option>
+                                    <option>Business Trip</option>
+                                    <option>Family Stay</option>
+                                    <option>Honeymoon</option>
+                                    <option>Birthday / Anniversary</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="booking-separator"></div>
+                    <div class="booking-form-group">
+                        <div class="booking-group-heading">
+                            <span class="booking-icon">
+                                <i class="fa-regular fa-comment-dots"></i>
+                            </span>
+                            <div>
+                                <h3>Special Requests</h3>
+                                <p>Let us know if you have any special preferences.</p>
+                            </div>
+                        </div>
+                        <textarea name="special_requests" rows="4" placeholder="Write your requests here..."></textarea>
+                    </div>
+                    <div class="booking-terms">
+                        <label>
+                            <input type="checkbox" name="terms" required>
+                            <span>
+                                I agree to the
+                                <a href="#">Terms & Conditions</a>
+                                and
+                                <a href="#">Privacy Policy</a>.
+                            </span>
+                        </label>
+                    </div>
+                    <button type="submit" class="booking-submit-btn">
+                        Submit Reservation Request
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                    <p class="booking-security">
+                        <i class="fa-solid fa-lock"></i>
+                        Your personal information is safe with us.
+                    </p>
+                </form>
+            </div>
+            <div class="booking-side-panel">
+                <div class="booking-side-image">
+                    <img src="./images/stayora-hotel.png" alt="Stayora Hotel">
+                    <div class="booking-image-overlay">
+                        <span>WELCOME TO STAYORA</span>
+                        <h2>Where Every Stay Becomes a Beautiful Memory.</h2>
+                    </div>
+                </div>
+                <div class="booking-side-content">
+                    <span class="side-small-heading">THE STAYORA PROMISE</span>
+                    <h3>A Stay Designed Around You.</h3>
+                    <p>
+                        Experience thoughtfully designed spaces,
+                        warm hospitality and comfort in every detail.
+                        We look forward to welcoming you.
+                    </p>
+                    <div class="booking-benefit">
+                        <i class="fa-solid fa-check"></i>
+                        <span>Personalised Guest Assistance</span>
+                    </div>
+                    <div class="booking-benefit">
+                        <i class="fa-solid fa-check"></i>
+                        <span>Thoughtful Hospitality</span>
+                    </div>
+                    <div class="booking-benefit">
+                        <i class="fa-solid fa-check"></i>
+                        <span>Comfort & Timeless Elegance</span>
+                    </div>
+                    <div class="booking-help">
+                        <i class="fa-solid fa-headset"></i>
+                        <div>
+                            <small>NEED BOOKING ASSISTANCE?</small>
+                            <h4>We're Here to Help</h4>
+                            <a href="contact.html">Contact Our Team <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<!-- FOOTER SECTION -->
+
+<footer id="contact" class="footer-section">
+    <div class="footer-image">
+        <img src="./images/stayora-hotel.png" alt="Stayora Hotel luxury interior">
+    </div>
+    <div class="footer-overlay"></div>
+    <div class="container footer-detail">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6 footer-column">
+                <a class="footer-logo" href="index.html">
+                    <img src="./images/stayora-logo.png" alt="Stayora Hotel Logo">
+                </a>
+                <p class="logo-para">
+                    Experience timeless elegance, exceptional
+                    hospitality, and thoughtfully designed comfort.
+                    At Stayora Hotel, every stay becomes a beautiful
+                    memory.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="Whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6 col-6 footer-column">
+                <h4>Explore</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Stayora</a>
+                <a href="room.html">Rooms & Suites</a>
+                <a href="experience.html">Experiences</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="col-lg-3 col-md-6 col-6 footer-column">
+                <h4>Guest Services</h4>
+                <a href="booking.html">Book Your Stay</a>
+                <a href="room.html">Room Amenities</a>
+                <a href="experience.html">Dining & Wellness</a>
+                <a href="contact.html">Frequently Asked Questions</a>
+                <a href="contact.html">Find Our Location</a>
+            </div>
+            <div class="col-lg-3 col-md-6 footer-column">
+                <h4>Get In Touch</h4>
+                <div class="contact-item">
+                    <span class="footer-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </span>
+                    <p>
+                        Stayora Hotel<br>
+                        Your destination address<br>
+                        Lucknow, India
+                    </p>
+                </div>
+                <div class="contact-item">
+                    <span class="footer-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </span>
+                    <p>
+                        <a href="tel:+919786452301">
+                            +91 9786452301
+                        </a>
+                    </p>
+                </div>
+                <div class="contact-item">
+                    <span class="footer-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </span>
+                    <p>
+                        <a href="mailto:info@stayorahotel.com">
+                            info@stayorahotel.com
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="container footer-bottom">
+        <div class="copyright">
+            © 2026 <strong>Stayora Hotel</strong>.
+            All Rights Reserved.
+        </div>
+        <div class="footer-bottom-links">
+            <a href="#privacy">Privacy Policy</a>
+            <a href="#terms">Terms & Conditions</a>
+        </div>
+    </div>
+</footer>
+
+
+
+ <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+<!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
